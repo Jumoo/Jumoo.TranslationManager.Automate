@@ -1,6 +1,7 @@
 # Jumoo.TranslationManager.Automate
 
-[![Jumoo.TranslationManager.Automate](https://img.shields.io/nuget/vpre/Jumoo.TranslationManager.Automate?label=Jumoo.TranslationManager.Automate)](https://www.nuget.org/packages/Jumoo.TranslationManager.Automate)
+[![Jumoo.TranslationManager.Automate versions](https://releases.jumoo.co.uk/badges/versions/Jumoo.TranslationManager.Automate.svg)](https://releases.jumoo.co.uk/package.html?name=Jumoo.TranslationManager.Automate)
+[![Jumoo.TranslationManager.Automate downloads](https://releases.jumoo.co.uk/badges/downloads/Jumoo.TranslationManager.Automate.svg)](https://www.nuget.org/packages/Jumoo.TranslationManager.Automate)
 
 Translation Manager support for [Umbraco.Automate](https://jumoo.co.uk/) — create, submit and
 approve Translation Manager jobs from Umbraco Automate workflows, and start workflows from
