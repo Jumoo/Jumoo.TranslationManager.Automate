@@ -10,7 +10,7 @@ updates:
     # out of dependabot security updates.
     ignore:
       - dependency-name: "Umbraco.*"
-      - dependency-name: "Clean"  # starter-kit majors track Umbraco majors (7=v17, 8=v18, 9=v19)
+      - dependency-name: "Clean"  # starter-kit majors track Umbraco majors (7=v17, 8=v18, 19=v19)
         update-types: ["version-update:semver-major"]
       - dependency-name: "Jumoo.TranslationManager*"
       # Packages that ship with .NET take its major version (10.x is .NET 10). A major

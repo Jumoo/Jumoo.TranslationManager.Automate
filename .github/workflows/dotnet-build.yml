@@ -1,4 +1,4 @@
-name: v17 - PR Project Build and Test
+name: v19 - PR Project Build and Test
 
 # The build lives in Jumoo/workflows (.github/workflows/dotnet-build.yml), shared by every
 # package repo: restore, build, test, and the dependency vulnerability scan (EU CRA,
