@@ -9,6 +9,7 @@ life, and nothing after that.
 
 | Version | Branch | Standard support ends | Security fixes end |
 | --- | --- | --- | --- |
+| 19.x | `v19/main` | June 2027 | December 2027 |
 | 17.x | `v17/main` | November 2027 | November 2028 |
 | Older | — | Ended | Ended |
 
